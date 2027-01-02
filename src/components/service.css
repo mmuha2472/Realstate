@@ -1,0 +1,48 @@
+.about {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    padding: 50px 8%;
+    margin-top: 50px;
+}
+
+.about-image,
+.about-content {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.about-content h1 {
+    font-size: 30px;
+    color: #302019;
+}
+
+.about-content p {
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.stats h2 {
+    color: #654535;
+    font-size: 28px;
+}
+
+.stats span {
+    font-size: 12px;
+}
+
+@media (max-width: 768px) {
+    .about {
+        flex-direction: column;
+    }
+}

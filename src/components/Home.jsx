@@ -1,8 +1,9 @@
-import IMG2 from './home1.jpeg'
+import IMG2 from './home1.png'
+import './home.css'
 
 function Home() {
     return (
-        <section className="hero">
+        <section className="hero" id="home">
             <div className="hero-text">
                 <h1>Find Your<br />Dream Home</h1>
                 <p>

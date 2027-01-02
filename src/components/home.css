@@ -1,0 +1,73 @@
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    padding: 20px 5%;
+    background: #fff8f3;
+    position: relative;
+}
+
+.hero-text {
+    width: 45%;
+    z-index: 1;
+}
+
+.hero-text h1 {
+    font-size: 55px;
+    margin-bottom: 25px;
+}
+
+.hero-text p {
+    max-width: 360px;
+    line-height: 1.7;
+    margin-bottom: 40px;
+}
+
+.hero-img {
+    width: 55%;
+    object-fit: contain;
+}
+
+.search-box {
+    position: absolute;
+    bottom: -40px;
+    left: 10%;
+    width: 80%;
+    display: flex;
+    gap: 35px;
+    padding: 50px;
+    border-radius: 12px;
+    background: #ddc7ba;
+}
+
+.search-box input {
+    width: 25%;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .hero-text,
+    .hero-img {
+        width: 100%;
+    }
+
+    .hero-text h1 {
+        font-size: 38px;
+    }
+
+    .search-box {
+        bottom: -80px;
+        flex-wrap: wrap;
+    }
+
+    .search-box input {
+        width: 100%;
+    }
+}
